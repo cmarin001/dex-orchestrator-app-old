@@ -13,7 +13,7 @@ jobs:
     env:
       DASHBOARD_IMAGE: dex-orchestrator-app:${{ github.sha }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Build and start dashboard
         run: docker compose up --build --wait --wait-timeout 60
       - name: Check static routes
